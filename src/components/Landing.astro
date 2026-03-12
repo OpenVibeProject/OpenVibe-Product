@@ -1,0 +1,471 @@
+---
+import Header from "./Header.astro";
+import Footer from "./Footer.astro";
+---
+
+<div
+    class="relative flex min-h-screen w-full flex-col overflow-x-hidden bg-mesh"
+>
+    <div class="layout-container flex h-full grow flex-col">
+        <Header />
+        <main class="flex flex-col items-center">
+            <section
+                class="w-full max-w-[1200px] px-6 py-20 lg:py-32 flex flex-col items-center text-center"
+            >
+                <div
+                    class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-primary/30 bg-primary/10 text-primary text-xs font-bold mb-8 uppercase tracking-widest"
+                >
+                    <span class="relative flex h-2 w-2">
+                        <span
+                            class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"
+                        ></span>
+                        <span
+                            class="relative inline-flex rounded-full h-2 w-2 bg-primary"
+                        ></span>
+                    </span>
+                    v1.0.4 - Live on Github
+                </div>
+                <h1
+                    class="text-5xl md:text-7xl lg:text-8xl font-black leading-[1.1] tracking-tighter mb-8 luminescent-text"
+                >
+                    The Future of <span class="text-primary italic"
+                        >Open Source</span
+                    > Pleasure.
+                </h1>
+                <p
+                    class="text-lg md:text-xl text-slate-400 max-w-2xl leading-relaxed mb-12"
+                >
+                    Experience high-performance intimacy powered by a <span
+                        class="text-white font-medium">Rust core</span
+                    > and AI-assisted development. Private, powerful, and entirely
+                    yours.
+                </p>
+                <div
+                    class="flex flex-col sm:flex-row gap-4 w-full justify-center"
+                >
+                    <button
+                        class="flex min-w-[200px] items-center justify-center rounded-xl h-14 px-8 bg-primary text-white text-lg font-bold shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all"
+                    >
+                        Explore Github
+                    </button>
+                    <button
+                        class="flex min-w-[200px] items-center justify-center rounded-xl h-14 px-8 bg-white/5 border border-white/10 text-white text-lg font-bold hover:bg-white/10 transition-all"
+                    >
+                        Pre-order Unit
+                    </button>
+                </div>
+                <div
+                    class="mt-20 w-full aspect-video rounded-2xl overflow-hidden border border-white/10 glow-border bg-slate-900/50 relative group"
+                    data-alt="Abstract glowing 3D particle landscape representing data flow"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBJtE6KrmREVPZGqp0cZKCAD_uaw0YgTryyz_laT6feSyGql1Et9EpLY8KZOf61J4M6J_qWB1j8qbB7mtXXDRpnWieULuQCfA3HhwKXR8feONaEABJLGwPQs2-VRWU12p7tXxRgpiKSr_vC2UJJ1VKZWq2beKg0qyM6v4qYTNBRnY1LN4FYwUa8VQ4XJfeaqLwq1owTslEphswmPaJYvvcblXCCf-Ra3tGxT7Ny-FdepAoVapHIuk_LhQwNW_mAuTCYPRQozonLXcw"); background-size: cover; background-position: center;'
+                >
+                    <div
+                        class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors"
+                    >
+                    </div>
+                    <div
+                        class="absolute inset-0 flex items-center justify-center"
+                    >
+                        <div
+                            class="size-20 rounded-full bg-white/10 backdrop-blur-xl border border-white/20 flex items-center justify-center cursor-pointer hover:scale-110 transition-transform"
+                        >
+                            <span
+                                class="material-symbols-outlined text-4xl text-white"
+                                >play_arrow</span
+                            >
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="w-full max-w-[1200px] px-6 py-12">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div
+                        class="flex flex-col gap-2 rounded-2xl p-8 bg-white/5 border border-white/10"
+                    >
+                        <p
+                            class="text-slate-400 text-sm font-medium uppercase tracking-widest"
+                        >
+                            Dev Time
+                        </p>
+                        <p
+                            class="text-white text-4xl font-black luminescent-text"
+                        >
+                            500+ Hours
+                        </p>
+                    </div>
+                    <div
+                        class="flex flex-col gap-2 rounded-2xl p-8 bg-white/5 border border-white/10"
+                    >
+                        <p
+                            class="text-slate-400 text-sm font-medium uppercase tracking-widest"
+                        >
+                            Waitlist Users
+                        </p>
+                        <p
+                            class="text-white text-4xl font-black luminescent-text"
+                        >
+                            1.2k+
+                        </p>
+                    </div>
+                    <div
+                        class="flex flex-col gap-2 rounded-2xl p-8 bg-white/5 border border-white/10"
+                    >
+                        <p
+                            class="text-slate-400 text-sm font-medium uppercase tracking-widest"
+                        >
+                            Github Stars
+                        </p>
+                        <p
+                            class="text-white text-4xl font-black luminescent-text"
+                        >
+                            850+
+                        </p>
+                    </div>
+                </div>
+            </section>
+            <section class="w-full max-w-[1200px] px-6 py-24">
+                <div class="mb-16">
+                    <h2
+                        class="text-3xl md:text-5xl font-bold mb-6 luminescent-text"
+                    >
+                        Engineered for Excellence
+                    </h2>
+                    <p class="text-slate-400 text-lg max-w-2xl">
+                        Transparency meets performance. Every line of code is
+                        audited for your security and satisfaction.
+                    </p>
+                </div>
+                <div
+                    class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"
+                >
+                    <div
+                        class="flex flex-col gap-4 rounded-2xl border border-white/10 bg-white/5 p-8 hover:border-primary/50 transition-colors group"
+                    >
+                        <div
+                            class="text-primary size-12 flex items-center justify-center rounded-lg bg-primary/10 group-hover:bg-primary group-hover:text-white transition-all"
+                        >
+                            <span class="material-symbols-outlined">code</span>
+                        </div>
+                        <h3 class="text-xl font-bold">Open Source</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Complete freedom to audit, modify, and extend. Your
+                            pleasure shouldn't be a black box.
+                        </p>
+                    </div>
+                    <div
+                        class="flex flex-col gap-4 rounded-2xl border border-white/10 bg-white/5 p-8 hover:border-primary/50 transition-colors group"
+                    >
+                        <div
+                            class="text-primary size-12 flex items-center justify-center rounded-lg bg-primary/10 group-hover:bg-primary group-hover:text-white transition-all"
+                        >
+                            <span class="material-symbols-outlined">dns</span>
+                        </div>
+                        <h3 class="text-xl font-bold">Self-Hostable</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Deploy your own control server. No cloud required,
+                            keep your patterns local.
+                        </p>
+                    </div>
+                    <div
+                        class="flex flex-col gap-4 rounded-2xl border border-white/10 bg-white/5 p-8 hover:border-primary/50 transition-colors group"
+                    >
+                        <div
+                            class="text-primary size-12 flex items-center justify-center rounded-lg bg-primary/10 group-hover:bg-primary group-hover:text-white transition-all"
+                        >
+                            <span class="material-symbols-outlined"
+                                >menu_book</span
+                            >
+                        </div>
+                        <h3 class="text-xl font-bold">100% Documented</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Detailed assembly guides and API documentation for
+                            every module.
+                        </p>
+                    </div>
+                    <div
+                        class="flex flex-col gap-4 rounded-2xl border border-white/10 bg-white/5 p-8 hover:border-primary/50 transition-colors group"
+                    >
+                        <div
+                            class="text-primary size-12 flex items-center justify-center rounded-lg bg-primary/10 group-hover:bg-primary group-hover:text-white transition-all"
+                        >
+                            <span class="material-symbols-outlined">bolt</span>
+                        </div>
+                        <h3 class="text-xl font-bold">Rust Socket Server</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Ultra-low latency control via high-performance Rust
+                            networking core.
+                        </p>
+                    </div>
+                </div>
+            </section>
+            <section
+                class="w-full max-w-[1200px] px-6 py-24 border-t border-white/5"
+            >
+                <h2
+                    class="text-3xl md:text-5xl font-bold mb-16 text-center luminescent-text"
+                >
+                    Choose Your Path
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div
+                        class="flex flex-col p-10 rounded-3xl bg-white/5 border border-white/10 relative overflow-hidden group"
+                    >
+                        <div
+                            class="absolute -right-12 -top-12 size-48 bg-primary/10 rounded-full blur-3xl"
+                        >
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">
+                            Build It Yourself
+                        </h3>
+                        <p class="text-slate-400 mb-8 flex-grow">
+                            For the makers and the curious. Download the CAD
+                            files, flash the firmware, and assemble it from
+                            scratch. Total transparency.
+                        </p>
+                        <div class="flex flex-col gap-4">
+                            <div
+                                class="flex items-center gap-3 text-sm text-slate-300"
+                            >
+                                <span
+                                    class="material-symbols-outlined text-primary"
+                                    >check_circle</span
+                                >
+                                Free CAD &amp; Source Code
+                            </div>
+                            <div
+                                class="flex items-center gap-3 text-sm text-slate-300"
+                            >
+                                <span
+                                    class="material-symbols-outlined text-primary"
+                                    >check_circle</span
+                                >
+                                Community Support
+                            </div>
+                            <div
+                                class="flex items-center gap-3 text-sm text-slate-300"
+                            >
+                                <span
+                                    class="material-symbols-outlined text-primary"
+                                    >check_circle</span
+                                >
+                                Hardware Shopping List
+                            </div>
+                        </div>
+                        <button
+                            class="mt-10 w-full py-4 rounded-xl border border-white/20 hover:bg-white/10 font-bold transition-all"
+                        >
+                            Fork on Github
+                        </button>
+                    </div>
+                    <div
+                        class="flex flex-col p-10 rounded-3xl bg-primary/10 border-2 border-primary relative overflow-hidden group shadow-[0_0_40px_rgba(19,91,236,0.1)]"
+                    >
+                        <div
+                            class="absolute -right-8 -top-8 px-6 py-2 bg-primary text-white text-xs font-bold uppercase tracking-widest rotate-12"
+                        >
+                            Popular
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">
+                            Get it Built by Us
+                        </h3>
+                        <p class="text-slate-400 mb-8 flex-grow">
+                            Professionally assembled and tested. Using
+                            medical-grade materials and the same open-source
+                            heart. Ready to vibe.
+                        </p>
+                        <div class="text-4xl font-black mb-8 luminescent-text">
+                            $25 <span
+                                class="text-sm font-normal text-slate-400 line-through ml-2"
+                                >$49</span
+                            >
+                        </div>
+                        <div class="flex flex-col gap-4">
+                            <div
+                                class="flex items-center gap-3 text-sm text-slate-300"
+                            >
+                                <span
+                                    class="material-symbols-outlined text-primary"
+                                    >check_circle</span
+                                >
+                                Medical Grade Silicone
+                            </div>
+                            <div
+                                class="flex items-center gap-3 text-sm text-slate-300"
+                            >
+                                <span
+                                    class="material-symbols-outlined text-primary"
+                                    >check_circle</span
+                                >
+                                Pre-flashed Firmware
+                            </div>
+                            <div
+                                class="flex items-center gap-3 text-sm text-slate-300"
+                            >
+                                <span
+                                    class="material-symbols-outlined text-primary"
+                                    >check_circle</span
+                                >
+                                12-Month Warranty
+                            </div>
+                        </div>
+                        <button
+                            class="mt-10 w-full py-4 rounded-xl bg-primary hover:bg-primary/90 text-white font-bold transition-all shadow-lg shadow-primary/30"
+                        >
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </section>
+            <section class="w-full max-w-[1200px] px-6 py-24">
+                <div class="flex flex-col items-center text-center mb-16">
+                    <h2
+                        class="text-3xl md:text-5xl font-bold mb-4 luminescent-text"
+                    >
+                        Loved by the Community
+                    </h2>
+                    <div class="flex items-center gap-1 text-yellow-400">
+                        <span class="material-symbols-outlined fill-1"
+                            >star</span
+                        >
+                        <span class="material-symbols-outlined fill-1"
+                            >star</span
+                        >
+                        <span class="material-symbols-outlined fill-1"
+                            >star</span
+                        >
+                        <span class="material-symbols-outlined fill-1"
+                            >star</span
+                        >
+                        <span class="material-symbols-outlined">star_half</span>
+                        <span class="ml-2 text-white font-bold">4.8 / 5</span>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div
+                        class="p-8 rounded-2xl bg-white/5 border border-white/10 italic"
+                    >
+                        <div class="flex gap-1 text-yellow-400 mb-4">
+                            <span class="material-symbols-outlined text-sm"
+                                >star</span
+                            >
+                            <span class="material-symbols-outlined text-sm"
+                                >star</span
+                            >
+                            <span class="material-symbols-outlined text-sm"
+                                >star</span
+                            >
+                            <span class="material-symbols-outlined text-sm"
+                                >star</span
+                            >
+                            <span class="material-symbols-outlined text-sm"
+                                >star</span
+                            >
+                        </div>
+                        <p class="text-slate-300 mb-6">
+                            "Finally, a toy that doesn't track my data to a
+                            random cloud server. The Rust implementation is rock
+                            solid and incredibly responsive."
+                        </p>
+                        <div class="flex items-center gap-3">
+                            <div
+                                class="size-10 rounded-full bg-primary/20"
+                                data-alt="User avatar 1"
+                                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBnI5dRAUQgI70IhtHwlJAOOHH7GpX5btJnZFePUjtXm4SK9gjFU7DkaU3HbNLay8xSC5VURfjnT9IYc4u8LHP6GAzQOHcb3QJ8C-RFyjl4o0mnom-73mjhHvmlare0KtFpUKD4ScupvCane41KG9ldb0hSomkzZw0Meo0AtQjlyDgC1HGWtWdClwjP7D90wH7qGhRkuLKJ9iObyzqZIcm3YS61l2iMenXwT_WpWjAKjByXwveI4aBy8i0tQwbRD3U3eCoaIipWueQ"); background-size: cover;'
+                            >
+                            </div>
+                            <div class="text-sm">
+                                <div class="font-bold text-white">Alex K.</div>
+                                <div class="text-slate-500">
+                                    Security Researcher
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="p-8 rounded-2xl bg-white/5 border border-white/10 italic"
+                    >
+                        <div class="flex gap-1 text-yellow-400 mb-4">
+                            <span class="material-symbols-outlined text-sm"
+                                >star</span
+                            >
+                            <span class="material-symbols-outlined text-sm"
+                                >star</span
+                            >
+                            <span class="material-symbols-outlined text-sm"
+                                >star</span
+                            >
+                            <span class="material-symbols-outlined text-sm"
+                                >star</span
+                            >
+                            <span class="material-symbols-outlined text-sm"
+                                >star</span
+                            >
+                        </div>
+                        <p class="text-slate-300 mb-6">
+                            "I built mine over a weekend. The assembly guide is
+                            top-notch. It's empowering to know exactly how the
+                            hardware works."
+                        </p>
+                        <div class="flex items-center gap-3">
+                            <div
+                                class="size-10 rounded-full bg-primary/20"
+                                data-alt="User avatar 2"
+                                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCwTpCuORdqf8ogQ7OO-ilwA73ysVuLqxAnZgJ5gm1vfU_I8war3MAZ1VRmdMgqTsJvSJ4aeTv4exV5g3ZPBlX2v9D75gatSiBl3pbCneXhxW0irmT6u5QBMYCZX4gPKnBfleMqbpgdvku_zPblJd2lbON9PJGMd-P8aUbT_jdZqawoTfiMLK8q73ZxEbTc4-K2j56dVIK6YeNBZMAxkyZDDnZYcemG1MkZ4MRxHmiThPkwb17k02CPed7VUEXKlLzFVOc91HF-hBE"); background-size: cover;'
+                            >
+                            </div>
+                            <div class="text-sm">
+                                <div class="font-bold text-white">
+                                    S. Miller
+                                </div>
+                                <div class="text-slate-500">
+                                    Embedded Engineer
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="p-8 rounded-2xl bg-white/5 border border-white/10 italic"
+                    >
+                        <div class="flex gap-1 text-yellow-400 mb-4">
+                            <span class="material-symbols-outlined text-sm"
+                                >star</span
+                            >
+                            <span class="material-symbols-outlined text-sm"
+                                >star</span
+                            >
+                            <span class="material-symbols-outlined text-sm"
+                                >star</span
+                            >
+                            <span class="material-symbols-outlined text-sm"
+                                >star</span
+                            >
+                            <span class="material-symbols-outlined text-sm"
+                                >star_half</span
+                            >
+                        </div>
+                        <p class="text-slate-300 mb-6">
+                            "Bought the pre-built version. The build quality is
+                            excellent and the API integration for VR apps is
+                            just seamless."
+                        </p>
+                        <div class="flex items-center gap-3">
+                            <div
+                                class="size-10 rounded-full bg-primary/20"
+                                data-alt="User avatar 3"
+                                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuApcCusWpmZxfYivUKtE8RMXRSSxDDyjIvlQl4kzqk7PTHPjWH4kcdv2rQBJ1RAFxXpQm0de3aOPxuJ7ZYZNSj6s2rcsFqnVNzZsj053C81s6y9eG2mf3Jppb8fhrpOilRSsaEpuJz04Ui99ngPO0DIaAbenOiRXtXGi0wlRQ05v2iJwDKwy3v7ChNTx0TWZaNKgahmQdexnaChzPGBcyur-V8VcHukeSvLyKHjQ0SBqiDzRM9KvEijzRWr_69rE0YJz0v9-6TF0fk"); background-size: cover;'
+                            >
+                            </div>
+                            <div class="text-sm">
+                                <div class="font-bold text-white">Jamie R.</div>
+                                <div class="text-slate-500">
+                                    Content Creator
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <Footer />
+    </div>
+</div>

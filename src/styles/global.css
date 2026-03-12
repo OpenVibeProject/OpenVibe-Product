@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #135bec;
+    --color-background-light: #f6f6f8;
+    --color-background-dark: #000000;
+    --font-display: "Space Grotesk", sans-serif;
+    --font-sans: "Space Grotesk", sans-serif;
+}
+
+@layer base {
+    .material-symbols-outlined {
+        font-family: 'Material Symbols Outlined';
+        font-weight: normal;
+        font-style: normal;
+        display: inline-block;
+        line-height: 1;
+        text-transform: none;
+        letter-spacing: normal;
+        word-wrap: normal;
+        white-space: nowrap;
+        direction: ltr;
+        -webkit-font-smoothing: antialiased;
+    }
+}
+
+@layer components {
+    .luminescent-text {
+        text-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+    }
+
+    .glow-border {
+        box-shadow: 0 0 20px rgba(19, 91, 236, 0.15);
+    }
+
+    .bg-mesh {
+        background-image: radial-gradient(circle at 50% -20%, #135bec33, transparent 50%),
+            radial-gradient(circle at 0% 100%, #135bec11, transparent 30%);
+    }
+}
